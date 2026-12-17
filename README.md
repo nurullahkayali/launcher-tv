@@ -1,9 +1,11 @@
-# Launcher
+# Wepu Home
+
+![Wepu Home](wepu-banner.png)
 
 Android TV ve Google TV için ücretsiz, reklamsız ana ekran uygulaması.
 
 - Kumandayla uygulama kısayolları ve kişiselleştirilebilir ana ekran.
-- Hava durumu, cihaz bağlantı bilgileri ve isteğe bağlı Uydu TV program bilgisi.
+- Hava durumu, cihaz bağlantı bilgileri ve isteğe bağlı Wepu program bilgisi.
 - Tek panelde bildirimler, düzen kilidi, gezinme sesleri ve yerel yedekleme.
 - GitHub üzerinden güncelleme kontrolü; APK kurulumu kullanıcı onayıyla yapılır.
 
